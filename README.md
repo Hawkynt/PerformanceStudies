@@ -19,6 +19,8 @@
 
 > A C# repository demonstrating and measuring low-level performance optimizations ([Paper](Paper.pdf)) — cache locality, pipeline utilization, register management and instruction-level tricks, each with benchmarks and an explanation of why it wins.
 
+![PerformanceStudies](docs/hero.svg)
+
 ## 🧭 Vision
 
 Most advice about fast C# is folklore: someone says a loop is faster unrolled, nobody measures, and
